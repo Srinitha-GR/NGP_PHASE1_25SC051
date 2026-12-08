@@ -18,3 +18,13 @@ public class Main
 	    System.out.println(b);
 	}
 }
+3.GET FLOAT INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner x = new Scanner(System.in);
+	    float a = x.nextFloat();
+	    System.out.println(a);
+	}
+}

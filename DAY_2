@@ -137,3 +137,26 @@ public class Main
 		System.out.println("Not a leap year");
 	}
 }
+12. U REPRESENTS NO OF UNITS. CALCULATE THE RATE USING GIVEN CONDITIONS
+1 TO 100 - Rs 10/UNIT
+100 TO 200 - Rs 15/UNIT
+200 TO 300 - Rs 20/UNIT
+ABOVE 300 - Rs 25/UNIT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int r;
+		int u = x.nextInt();
+		if(u>=1 && u<=100)
+		r = u*10;
+		else if(u>=101 && u<=200)
+		r = 1000 + (u-100)*15;
+		else if(u>=201 && u<=300)
+		r = 1000 + 1500 + (u-200)*20;
+		else
+		r = 1000 + 1500 + 2000 + (u-300)*25;
+		System.out.println(r);
+	}
+}

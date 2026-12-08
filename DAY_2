@@ -1,4 +1,3 @@
-
 1.BY USING ESCAPE SEQUENCE
 public class Main
 {
@@ -37,5 +36,15 @@ public class Main
 	    Scanner x = new Scanner(System.in);
 	    float f = x.nextFloat();
 	    System.out.printf("%.2f", f);
+	}
+}
+5.GET CHAR INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner x = new Scanner(System.in);
+	    char c = x.next().charAt(0);
+	    System.out.println(c);
 	}
 }

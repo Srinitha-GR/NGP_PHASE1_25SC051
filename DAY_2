@@ -1,3 +1,4 @@
+
 1.BY USING ESCAPE SEQUENCE
 public class Main
 {
@@ -26,5 +27,15 @@ public class Main
 	    Scanner x = new Scanner(System.in);
 	    float a = x.nextFloat();
 	    System.out.println(a);
+	}
+}
+4. PRINT ONLY THE 2 DIGITS AFTER POINT IN A FLOAT INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner x = new Scanner(System.in);
+	    float f = x.nextFloat();
+	    System.out.printf("%.2f", f);
 	}
 }

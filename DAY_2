@@ -61,3 +61,17 @@ public class Main
 		System.out.println("Not Equal");
 	}
 }
+7.GREATEST OF TWO NUMBERS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int a = x.nextInt();
+		int b = x.nextInt();
+		if(a>b)
+		System.out.println(a+" is greater");
+		else
+		System.out.println(b+" is greater");
+	}
+}

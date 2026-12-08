@@ -75,3 +75,65 @@ public class Main
 		System.out.println(b+" is greater");
 	}
 }
+8.CHECK WHETHER THE GIVEN INPUT IS POSITIVE, NEGATIVE OR ZERO
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int a = x.nextInt();
+		if(a>0)
+		System.out.println("Positive");
+		else if(a<0)
+		System.out.println("Negative");
+		else
+		System.out.println("Zero");
+	}
+}
+9.CHECK WHETHER THE GIVEN INPUT IS DIVISIBLE BY 3 IF NOT, PRINT ITS REMAINDER ALSO
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int a = x.nextInt();
+		if(a%3 == 0)
+		System.out.println("DIVISIBLE BY 3");
+		else
+		{
+		    int r = a%3;
+		    System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+r);
+		}
+	}
+}
+10.CHECK WHETHER THE GIVEN INPUT IS DIVISIBLE BY 3 and 5
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int a = x.nextInt();
+		if(a%3==0)
+		{
+		    if(a%5==0)
+		    System.out.println("HiHello");
+		    else
+		    System.out.println("Hi");
+		}
+		else if(a%5 == 0)
+		System.out.println("Hello");
+	}
+}
+11. CHECK IF THE GIVEN YEAR IS LEAP YEAR OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int y = x.nextInt();
+		if(y%400==0 || (y%4==0 && y%100!=0))
+		System.out.println("Leap year");
+		else
+		System.out.println("Not a leap year");
+	}
+}

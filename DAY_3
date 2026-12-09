@@ -132,3 +132,94 @@ public class Main
 		}
 	}
 }
+8.MULTIPLICATION TABLE WITHOUT MULTIPLYING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int t = x.nextInt();
+		int n = x.nextInt();
+		for(int i = 1; i<=t; i++)
+		{
+		    int s = 0;
+		    int j = 1;
+		    while(j<=i)
+		    {
+		        s = s+n;
+		        j++;
+		    }
+		    System.out.println(i+" * "+n+" = "+s);
+		}
+	}
+}
+9.FINDING NUMBER OF DIGITS IN THE INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int c = 0;
+		while(n>0)
+		{
+		    n = n/10;
+		    c++;
+		}
+		System.out.println(c);
+	}
+}
+10.FINDING SUM OF DIGITS IN THE INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int s = 0;
+		while(n>0)
+		{
+		    int r = n%10;
+		    s = s+r;
+		    n = n/10;
+		}
+		System.out.println(s);
+	}
+}
+11.REVERSE THE GIVEN INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int s = 0;
+		while(n>0)
+		{
+		    int r = n%10;
+		    s = s*10+r;
+		    n = n/10;
+		}
+		System.out.println(s);
+	}
+}
+12.COUNT THE OCCURENCES OF THE DIGIT FROM THE GIVEN INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int s = x.nextInt();
+		int c = 0;
+		while(n>0)
+		{
+		    int r = n%10;
+		    if(r == s)
+		    c++;
+		    n = n/10;
+		}
+		System.out.println(c);
+	}
+}
+13.

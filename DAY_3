@@ -117,3 +117,18 @@ public class Main
 		System.out.println(f);
 	}
 }
+7.MULTIPLICATION TABLE WITHIN GIVEN TIMES
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int t = x.nextInt();
+		int n = x.nextInt();
+		for(int i = 1; i<=t; i++)
+		{
+		    int a = n*i;
+		    System.out.println(i+" * "+n+" = "+a);
+		}
+	}
+}

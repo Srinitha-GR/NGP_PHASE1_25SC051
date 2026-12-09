@@ -1,0 +1,80 @@
+1.CHECK WHETHER THE GIVEN TIME IS VALID
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int h = x.nextInt();
+		int m = x.nextInt();
+		int s = x.nextInt();
+		if((h>=0 && h<=23) && (m>=0 && m<=59) && (m>=0 && m<=59))
+		System.out.println("VALID");
+		else
+		System.out.println("NOT VALID");
+	}
+}
+2.TO PRINT THE DEPARTMENTS USING SWITCH CASES
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		switch(n)
+		{
+		    case 1:
+		        System.out.println("CSE");
+		        break;
+		    case 2:
+		        System.out.println("EEE");
+		        break;
+		    case 3:
+		        System.out.println("CSBS");
+		        break;
+		    case 4:
+		        System.out.println("CS");
+		        break;
+	        case 5:
+	            System.out.println("AIML");
+	            break;
+	        default:
+	            System.out.println("NOT VALID");
+		}
+	}
+}
+3.PERFORM OPERATIONS USING SWICH CASE
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		char c = x.next().charAt(0);
+		int a = x.nextInt();
+		int b = x.nextInt();
+		switch(c)
+		{
+		    case '+':
+		        int s = a+b;
+		        System.out.println(s);
+		        break;
+		    case '-':
+		        int d = a-b;
+		        System.out.println(d);
+		        break;
+		    case '*':
+		        int m = a*b;
+		        System.out.println(m);
+		        break;
+		    case '/':
+		        int di = a/b;
+		        System.out.println(di);
+		        break;
+		    case '%':
+		        int mo = a%b;
+		        System.out.println(mo);
+		        break;
+		    default:
+		        System.out.println("NOT VALID");
+		}
+	}
+}

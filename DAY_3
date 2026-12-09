@@ -90,3 +90,30 @@ public class Main
 		System.out.println(i);
 	}
 }
+5.FIND THE FACTORS OF GIVEN INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        for(int i = 1; i<=n; i++) //i<=n/2 can be used to reduce the no of iterations.
+        {
+            if(n%i==0)
+            System.out.print(i+" ");
+        }
+	}
+}
+6. FIND THE FACTORIAL OF GIVEN INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int f = 1;
+		for(int i = 1; i<=n; i++)
+		f = f*i;
+		System.out.println(f);
+	}
+}

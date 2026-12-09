@@ -78,3 +78,15 @@ public class Main
 		}
 	}
 }
+4.GET THE STARTING AND ENDING RANGE FROM USER AND PRINT THE NUMBERS INBETWEEN
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int a = x.nextInt();
+		int b = x.nextInt();
+		for(int i = a; i<=b; i++)
+		System.out.println(i);
+	}
+}

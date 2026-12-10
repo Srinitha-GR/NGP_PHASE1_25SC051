@@ -62,3 +62,45 @@ public class Main
 	    }
 	}
 }
+4.CHECK WHETHER THE INPUT IS PALINDROME OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int m = n;
+		int s = 0;
+		while(m!=0)
+		{
+		    int r = m%10;
+		    s = s*10 + r;
+		    m = m/10;
+		}
+		if(s == n)
+		System.out.println("PALINDROME");
+		else
+		System.out.println("NOT PALINDROME");
+	}
+}
+5.CHECK WHETHER THE GIVEN INPUT IS ARMSTRONG NUMBER OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int m = n;
+		int s = 0;
+		while(m!=0)
+		{
+		    int r = m%10;
+		    s = s+(r*r*r);
+		    m = m/10;
+		}
+		if(s == n)
+		System.out.println("ARMSTRONG NUMBER");
+		else
+		System.out.println("NOT AN ARMSTRONG NUMBER");
+	}
+}

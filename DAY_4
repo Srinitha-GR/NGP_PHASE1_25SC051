@@ -42,8 +42,10 @@ public class Main
 {
 	public static void main(String[] args) {
 		Scanner x = new Scanner(System.in);
-	    int a = x.nextInt();
+	    int a = x.nextInt(); //a = 0
 	    int b = x.nextInt();
+		while(a<=1)
+		a = a+1;  //so that a value increases to 2 and proceeds to find if it is prime.
 	    for(int i = a; i<=b; i++)
 	    {
 	        int c = 0;

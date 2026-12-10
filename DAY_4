@@ -104,3 +104,71 @@ public class Main
 		System.out.println("NOT AN ARMSTRONG NUMBER");
 	}
 }
+
+
+                                                        PATTERNS
+6.     *****
+      *****
+     *****
+    *****
+   *****        
+COMBINATIONATION  OF BASE 3 AND BASE 1
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		for(int row = 0; row<n; row++, System.out.println())
+		{
+		    for(int col = 0; col<n-row-1; col++)
+		    System.out.print(" ");
+		    for(int col = 0; col<n; col++)
+		    System.out.print("*");
+		}
+	}
+}
+7.*****
+   *****
+    *****
+     *****
+      *****
+COMBINATION OF BASE 2 AND BASE 1
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		for(int row = 0; row<n; row++, System.out.println())
+		{
+		    for(int col = 0; col<row; col++)
+		    System.out.print(" ");
+		    for(int col = 0; col<n; col++)
+		    System.out.print("*");
+		}
+	}
+}
+8. **********
+   **** **** 
+   ***  ***
+   **   **
+   *    *
+COMBINATION OF BASE 3, BASE 2 AND BASE 3
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		for(int row = 0; row<n; row++, System.out.println())
+		{
+		    for(int col = 0; col<n-row; col++)
+		    System.out.print("*");
+		    for(int col = 0; col<row; col++)
+		    System.out.print(" ");
+		    for(int col = 0; col<n-row; col++)
+		    System.out.print("*");
+		}
+	}
+}

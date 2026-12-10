@@ -206,6 +206,7 @@ public class Main
 ***
 **
 *
+COMBINATION OF 2 ROW LOOPS + BASE 2 + BASE 3
 import java.util.*;
 public class Main
 {

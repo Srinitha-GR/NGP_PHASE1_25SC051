@@ -36,7 +36,7 @@ public class Main
 		System.out.println("NOT A PRIME NUMBER");
 	}
 }
-3.TO PRINT THE PRIME NUMBERS FROM THE GIVEN RANGE
+3.TO PRINT THE PRIME NUMBERS FROM THE GIVEN RANGE(TCS SPECIFIC QUESTION)
 import java.util.*;
 public class Main
 {

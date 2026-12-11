@@ -1,0 +1,68 @@
+1.HOLLOW SQUARE
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		for(int r = 1; r<=n; r++, System.out.println())
+		{
+		    for(int c = 1; c<=n; c++)
+		    {
+		        if(r == 1 || r == n ||  c == 1 || c == n)
+		        System.out.print("*");
+		        else
+		        System.out.print(" ");
+		    }
+		}
+	}
+}
+2.STAR
+*   *
+ * * 
+  *  
+ * * 
+*   *
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int r,c;
+		for(r = 0; r<n; r++, System.out.println())
+		{
+		    for(c = 0; c<n; c++)
+		    {
+		        if((r == c) || (r+c == n-1))
+		        System.out.print("*");
+		        else
+		        System.out.print(" ");
+		    }
+		}
+	}
+}
+3.
+0101
+1010
+0101
+1010
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int r,c;
+		for(r = 0; r<n; r++, System.out.println())
+		{
+		    for(c = 0; c<n; c++)
+		    {
+		        if((r+c)%2 == 0)
+		        System.out.print("0");
+		        else
+		        System.out.print("1");
+		    }
+		}
+	}
+}

@@ -125,3 +125,58 @@ class Main
         System.out.print(arr[i]+" ");
     }
 }
+5. SUM OF ARRAY ELEMENTS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int arr[] = new int[n];
+		for(int i = 0; i<n; i++)
+		arr[i] = x.nextInt();
+		int s = 0;
+		for(int i = 0; i<n; i++)
+		s = s+arr[i];
+		System.out.println(s);
+		
+	}
+}
+6. FIND THE NUMBER OF ODD ELEMENTS AND EVEN ELEMENTS IN AN ARRAY
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int arr[] = new int[n];
+		for(int i = 0; i<n; i++)
+		arr[i] = x.nextInt();
+		int o = 0;
+		int e = 0;
+		for(int i = 0; i<n; i++)
+		{
+		    if(arr[i]%2 == 0)
+		    e++;
+		    else
+		    o++;
+		}
+		System.out.println("ODD COUNT: "+o);
+		System.out.println("EVEN COUNT: "+e);
+	}
+}
+7. SWAP TWO NUMBERS USING XOR GATE
+import java.util.*;
+public class Main2
+{
+    public static void main(String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int m = x.nextInt();
+        n = n^m;
+        m = n^m; 
+        n = n^m;
+        System.out.println(n);
+        System.out.println(m);
+    }
+}

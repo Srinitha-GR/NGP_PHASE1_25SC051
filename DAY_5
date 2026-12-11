@@ -66,6 +66,34 @@ public class Main
 		}
 	}
 }
+4.
+*******
+**   **
+* * * *
+*  *  *
+* * * *
+**   **
+*******
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		int n = x.nextInt();
+		int m = (2*n)-1;
+		for(int r = 0; r<m; r++, System.out.println())
+		{
+		    for(int c = 0; c<m; c++)
+		    {
+		        if(r == 0 || r == m-1 || c == 0 || c == m-1 || r == c || (r+c)==m+1)
+		        System.out.print("*");
+		        else
+		        System.out.print(" ");
+		    }
+		}
+	}
+}
+
                                                     DATA STRUCTURE
 Data Structures 
 • When memory is allocated continuously, the memory blocks are 
@@ -110,7 +138,7 @@ Syntax:
 datatype arrayname[]=new datatype[];
 
 
-4. GET ARRAY INPUT FROM USER AND DISPLAY IT
+5. GET ARRAY INPUT FROM USER AND DISPLAY IT
 import java.util.*;
 class Main
 {
@@ -125,7 +153,7 @@ class Main
         System.out.print(arr[i]+" ");
     }
 }
-5. SUM OF ARRAY ELEMENTS
+6. SUM OF ARRAY ELEMENTS
 import java.util.*;
 public class Main
 {
@@ -142,7 +170,7 @@ public class Main
 		
 	}
 }
-6. FIND THE NUMBER OF ODD ELEMENTS AND EVEN ELEMENTS IN AN ARRAY
+7. FIND THE NUMBER OF ODD ELEMENTS AND EVEN ELEMENTS IN AN ARRAY
 import java.util.*;
 public class Main
 {
@@ -165,7 +193,7 @@ public class Main
 		System.out.println("EVEN COUNT: "+e);
 	}
 }
-7. SWAP TWO NUMBERS USING XOR GATE
+8. SWAP TWO NUMBERS USING XOR GATE
 import java.util.*;
 public class Main2
 {
@@ -180,7 +208,7 @@ public class Main2
         System.out.println(m);
     }
 }
-8. REVERSE THE ELEMENTS OF ARRAY
+9. REVERSE THE ELEMENTS OF ARRAY
 import java.util.*;
 public class Main
 {
@@ -194,7 +222,7 @@ public class Main
 		System.out.print(a[i]+" ");
 	}
 }
-9. FIND THE AVERAGE OF THE ELEMENTS OF ARRAY THAT ARE EVEN AND DIVISIBLE BY 3
+10. FIND THE AVERAGE OF THE ELEMENTS OF ARRAY THAT ARE EVEN AND DIVISIBLE BY 3
 import java.util.*;
 public class Main
 {

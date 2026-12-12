@@ -55,4 +55,84 @@ class Solution {
         return m;
     }
 }
-4. 
+4. LEETCODE PROBLEM: 121 BEST TIME TO BUY AND SELL STOCKS
+class Solution {
+    public int maxProfit(int[] prices) {
+      int p=0,mp=0,cp,i;
+        cp=Integer.MAX_VALUE;
+        for(i=0;i<prices.length;i++){
+            if(prices[i]<cp)
+                cp=prices[i];
+            else
+                p=prices[i]-cp;
+            if(p>mp)
+                mp=p;
+        }
+        return mp;
+        
+    }
+}
+5. LEETCODE PROBLEM: 26 REMOVE DUPLICATES FROM SORTED ARRAY
+class Solution {
+    public int removeDuplicates(int[] nums) {
+        int n = nums.length;
+        int j = 1, i;
+        for(i = 1; i<n; i++)
+        {
+            if(nums[i] > nums[i-1])
+            {
+                nums[j] = nums[i];
+                j++;
+            }
+        }
+        return j;
+    }
+}
+                                                   2D ARRAY
+6. GET THE INPUT FOR 2D ARRAY AND DISPLAY THE OUTPUT
+import java.util.*;
+class Main {
+    public static void main(String args[])
+    {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int m = x.nextInt();
+        int arr[][] = new int[n][m];
+        for(int i = 0; i<n; i++, System.out.println())
+        {
+            for(int j = 0; j<m; j++){
+                arr[i][j] = x.nextInt();
+            }
+        }
+        for(int i = 0; i<n; i++, System.out.println())
+        {
+            for(int j = 0; j<m; j++){
+            System.out.print(arr[i][j]+" ");
+            }
+        }
+    }
+}
+7. DISPLAY THE PRIMARY AND SECONDARY DIAGONALS OF THE GIVEN INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int arr[][] = new int[n][n];
+        for(int i = 0; i<n; i++)
+        {
+            for(int j = 0; j<n; j++){
+                arr[i][j] = x.nextInt();
+            }
+        }
+        for(int i = 0; i<n; i++)
+        System.out.print(arr[i][i]);
+        System.out.println();
+        for(int i = 0; i<n; i++)
+        {
+                System.out.print(arr[i][n-1-i]);
+        }
+        
+	}
+}

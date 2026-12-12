@@ -1,1 +1,58 @@
+1. LEETCODE PROBLEM: 268 MISSING NUMBER
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int n =sc.nextInt();
+int arr[]=new int[n];
 
+for(int i=0;i<n-1;i++){
+   arr[i]=sc.nextInt();
+}
+int s=0;
+for(int i=0;i<n;i++){
+   s=s+arr[i];
+}
+int m=0;
+for(int i=0;i<n;i++){
+   m=m+i;
+}
+int ans=m-s;
+
+System.out.print(ans);
+}
+}
+2. LEETCODE PROBLEM: 136 SINGLE NUMBER
+class Solution {
+    public int singleNumber(int[] nums) {
+        int n = nums.length;
+        int m=0;
+        for(int i = 0; i<n; i++)
+        {
+            m = m^nums[i];
+            System.out.println(m);
+        }
+        return m;
+    }
+}
+3. LEETCODE PROBLEM: 1480 RUNNINGG SUM OF 1D ARRAY
+class Solution {
+    public int[] runningSum(int[] nums) {
+        int n = nums.length;
+        int m[] = new int[n];
+        int s = 0;
+        int k = 0;
+        for(int i = 0; i<n; i++)
+        {
+            for(int j = 0; j<=i; j++)
+            {
+                s = s + nums[j];
+            }
+            m[k++] = s;
+            s = 0;
+        }
+        return m;
+    }
+}
+4. 

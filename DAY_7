@@ -171,4 +171,17 @@ public class Main
 		System.out.println("String is not palindrome");
 	}
 }
-11. 
+11. to append two strings
+import java.util.*;
+class Main
+{
+    public static void main(String args[])
+    {
+        Scanner x = new Scanner(System.in);
+        String s1 = x.nextLine();
+        String s2 = x.nextLine();
+        StringBuilder obj = new StringBuilder(s1);
+        obj.append(s2);
+        System.out.print(obj);
+    }
+}

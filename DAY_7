@@ -75,3 +75,100 @@ public class Main
 		System.out.println(s1);
 	}
 }
+6. CONVERT THE UPPERCASE LETTERS OF A STRING TO LOWERCASE AND VICE VERSA
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		String s = x.nextLine();
+		String s1 = "";
+		for(char ch:s.toCharArray())
+		{
+		    if((int)ch >= 65 && (int)ch <= 90)
+		    {
+		        ch = (char)(ch+32);
+		        s1 = s1+ch;
+		    }
+		    else if((int)ch >= 97 && (int)ch <= 122){
+		        ch = (char)(ch-32);
+		        s1 = s1+ch;
+		    }
+		    else
+		    s1 = s1+ch;
+		}
+		System.out.println(s1);
+	}
+}
+7. REVERSE THE STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		String s = x.nextLine();
+		String s1 = "";
+		for(char ch:s.toCharArray())
+		{
+		    s1 = ch+s1;   
+		}
+		System.out.println(s1);
+	}
+}
+8. DISPLAY OF UNIQUE ELEMENTS OF STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		String s = x.nextLine();
+		int arr[] = new int[256];
+		for(char ch:s.toCharArray())
+		{
+		    arr[ch]++;
+		}
+		for(int i = 0; i<256; i++)
+		{
+		    if(arr[i] == 1)
+		    System.out.print((char)(i));
+		}
+	}
+}
+9. FREQUENCY OF LETTERS IN A STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		String s = x.nextLine();
+		int arr[] = new int[256];
+		for(char ch:s.toCharArray())
+		{
+		    arr[ch]++;
+		}
+		for(int i = 0; i<256; i++)
+		{
+		    if(arr[i] >= 1)
+		    System.out.println((char)(i)+"-"+arr[i]);
+		}
+	}
+}
+10. CHECK WHETHER THE GIVEN STRING IS PALINDROME OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner x = new Scanner(System.in);
+		String s = x.nextLine().toLowerCase();
+		String s1 = "";
+		for(char ch:s.toCharArray())
+		{
+		    s1 = ch+s1;
+		}
+		if(s.equals(s1))
+		System.out.println("String is palindrome");
+		else
+		System.out.println("String is not palindrome");
+	}
+}
+11. 

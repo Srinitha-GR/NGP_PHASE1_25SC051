@@ -159,3 +159,57 @@ class Main
         obj.cube();
     }
 }
+8. PERFECT SQUARE USING FUNCTIONS(METHOD TYPE 1)
+import java.util.*;
+class Main
+{
+    void ps()
+    {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int c = 0;
+        for(int i = 0; i<n/2; i++)
+        {
+            if(i*i == n)
+            {
+                c = 1;
+                System.out.print("Perfect square");
+                break;
+            }
+        }
+        if(c == 0)
+        System.out.print("Not a perfect square");
+    }
+    public static void main(String args[])
+    {
+        Main ob = new Main();
+        ob.ps();
+    }
+}
+9. PERFECT CUBE USING FUNCTIONS(METHOD TYPE 2)
+import java.util.*;
+class Main
+{
+    void cs()
+    {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int c = 0;
+        for(int i = 0; i<n/2; i++)
+        {
+            if(i*i*i == n)
+            {
+                c = 1;
+                System.out.print("Perfect cube");
+                break;
+            }
+        }
+        if(c == 0)
+        System.out.print("Not a perfect cube");
+    }
+    public static void main(String args[])
+    {
+        Main ob = new Main();
+        ob.cs();
+    }
+}

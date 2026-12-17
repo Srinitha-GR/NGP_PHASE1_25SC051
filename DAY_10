@@ -1,4 +1,4 @@
-SINGLE INHERITANCE
+1. SINGLE INHERITANCE
 class grandfather
 {
     void gen1()
@@ -22,3 +22,220 @@ class Main
         ob.gen1();
     }
 }
+2. MULTILEVEL INHERITANCE
+class grandfather
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends grandfather
+{
+    void gen2()
+    {
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3()
+    {
+        System.out.println("diamond");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        son ob = new son();
+        ob.gen3();
+        ob.gen2();
+        ob.gen1();
+    }
+}
+3. HIERARCHIAL INHERITANCE
+class father
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class son extends father
+{
+    void gen2()
+    {
+        System.out.println("gold");
+    }
+}
+class daughter extends father{
+    void gen3()
+    {
+        System.out.println("diamond");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        son ob = new son();
+        System.out.println("Son Properties");
+        ob.gen2();
+        ob.gen1();
+        daughter ob1 = new daughter();
+        System.out.println("Daughter Properties");
+        ob1.gen3();
+        ob1.gen1();
+    }
+}
+4. HYBRID INHERITANCE
+class granfather
+{
+    void gen()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends granfather
+{
+    void gen11()
+    {
+        System.out.println("Gold");
+    }
+}
+class mother extends father
+{
+    void gen12()
+    {
+        System.out.println("Rose gold");
+    }
+}
+class son extends father
+{
+    void gen2()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        father ob = new father();
+        System.out.println("father properties");
+        ob.gen11();
+        ob.gen();
+        mother ob1 = new mother();
+        System.out.println("mother properties");
+        ob1.gen12();
+        ob1.gen11();
+        ob1.gen();
+        son ob2 = new son();
+        System.out.println("son properties");
+        ob2.gen2();
+        ob2.gen11();
+        ob2.gen();
+        
+    }
+}
+5. EXAMPLE OF FINAL CLASS
+final class granfather
+{
+    void gen()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends granfather
+{
+    void gen11()
+    {
+        System.out.println("Gold");
+    }
+}
+class mother extends father
+{
+    void gen12()
+    {
+        System.out.println("Rose gold");
+    }
+}
+class son extends father
+{
+    void gen2()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        father ob = new father();
+        System.out.println("father properties");
+        ob.gen11();
+        ob.gen();
+        mother ob1 = new mother();
+        System.out.println("mother properties");
+        ob1.gen12();
+        ob1.gen11();
+        ob1.gen();
+        son ob2 = new son();
+        System.out.println("son properties");
+        ob2.gen2();
+        ob2.gen11();
+        ob2.gen();
+        
+    }
+}
+
+OUTPUT:
+Main.java:8: error: cannot inherit from final granfather
+class father extends granfather
+                     ^
+1 error
+6. EXAMPLE OF FINAL METHOD
+class grandfather
+{
+    final void gen2()
+    {
+        System.out.println("Silver");
+    }
+}
+class father extends grandfather
+{
+    void gen2()
+    {
+        System.out.println("gold");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        father ob = new father();
+        ob.gen2();
+    }
+}
+
+OUTPUT:
+Main.java:10: error: gen2() in father cannot override gen2() in grandfather
+    void gen2()
+         ^
+  overridden method is final
+1 error
+7. EXAMPLE OF FINAL VARIABLE
+class Main
+{
+    public static void main (String[] args) {
+        final int pi = 123;
+        pi = 23;
+        System.out.println(pi);
+    }
+}
+
+OUTPUT:
+Main.java:5: error: cannot assign a value to final variable pi
+        pi = 23;
+        ^
+1 error

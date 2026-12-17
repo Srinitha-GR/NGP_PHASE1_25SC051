@@ -352,3 +352,68 @@ class Main
         B ob = new B();
     }
 }
+10. CALLING PARENT CLASS VARIABLE USING SUPER
+import java.util.*;
+class A
+{
+    int a = 10;
+    A()
+    {
+        System.out.println("Super class constructor");
+    }
+}
+class B extends A
+{
+    int a = 15;
+    B()
+    {
+        super();
+        System.out.println("Sub class constructor");
+        System.out.println("Super class variable: "+super.a);
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        B ob = new B();
+    }
+}
+11. CALLING PARENT CLASS METHOD USING SUPER
+import java.util.*;
+class A
+{
+    int a = 10;
+    A()
+    {
+        System.out.println("Super class constructor");
+    }
+    void display()
+    {
+        System.out.println("Super class mathod");
+    }
+}
+class B extends A
+{
+    int a = 15;
+    B()
+    {
+        super();
+        System.out.println("Sub class constructor");
+        System.out.println("Super class variable: "+super.a);
+        System.out.println("Sub class variable: "+a);
+    }
+    void display()
+    {
+        super.display();
+        System.out.println("Sub class method");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        B ob = new B();
+        ob.display();
+    }
+}

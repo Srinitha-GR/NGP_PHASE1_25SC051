@@ -327,3 +327,28 @@ Balance: 10000.0
 Amount deposited.
 100
 Withdraw successful
+9. CALLING PARENT CLASS CONSTRUCTOR USING SUPER
+import java.util.*;
+class A
+{
+    A()
+    {
+        System.out.println("Super class constructor");
+    }
+}
+class B extends A
+{
+    int a = 15;
+    B()
+    {
+        super();
+        System.out.println("Sub class constructor");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        B ob = new B();
+    }
+}

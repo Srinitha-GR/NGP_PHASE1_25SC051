@@ -239,3 +239,91 @@ Main.java:5: error: cannot assign a value to final variable pi
         pi = 23;
         ^
 1 error
+8. Bank Account Management Using Encapsulation in Java
+Write a Java program to create a class called BankAccount using encapsulation.
+
+The class should contain the following:
+
+1. Declare two private variables:
+- accountHolder – to store the account holder's name.
+- balance – to store the account balance.
+2. Create a constructor to initialize the account holder's name and initial balance.
+
+3. Create getter methods:
+- getAccountHolder() – returns the account holder's name.
+- getBalance() – returns the current balance.
+4. Create a deposit() method:
+- If the deposit amount is greater than 0, add it to the balance.
+- Otherwise, display an invalid deposit message.
+5. Create a withdraw() method:
+- If the withdrawal amount is greater than 0 and less than or equal to the balance, deduct it from the balance.
+- Otherwise, display an insufficient balance or invalid amount message.
+
+PROGRAM:
+import java.util.*;
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name, double balance)
+    {
+        this.accountHolder = name;
+        if(balance >= 0)
+        this.balance = balance;
+    }
+    String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    double getBalance()
+    {
+        return balance;
+    }
+    void deposit(double damt)
+    {
+        if(damt > 0){
+        balance = balance+damt;
+        System.out.println("Amount deposited.");
+        }
+        else
+        System.out.println("Invalid deposit amount");
+    }
+    void withdraw(double wamt)
+    {
+        if(wamt > 0 && wamt <= balance)
+        {
+            balance = balance-wamt;
+            System.out.println("Withdraw successful");
+        }
+        else
+        {
+            System.out.println("Insufficient balance or invalid deposit message");
+        }
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        Scanner x = new Scanner(System.in);
+        String a = x.nextLine();
+        double b = x.nextDouble();
+        BankAccount ob = new BankAccount(a,b);
+        System.out.println("Name: "+(ob.getAccountHolder()));
+        System.out.println("Balance: "+(ob.getBalance()));
+        double da = x.nextDouble();
+        ob.deposit(da);
+        double wa = x.nextDouble();
+        ob.withdraw(wa);
+    }
+}
+
+OUTPUT:
+sri
+10000
+Name: sri
+Balance: 10000.0
+3000
+Amount deposited.
+100
+Withdraw successful

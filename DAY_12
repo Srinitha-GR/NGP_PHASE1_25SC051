@@ -1,0 +1,14 @@
+ARRAYLIST
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        ArrayList obj = new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(3.5);
+        obj.add('a');
+        obj.add("Hello");
+        System.out.println(obj);
+    }
+}

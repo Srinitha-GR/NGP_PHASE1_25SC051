@@ -1,4 +1,4 @@
-ARRAYLIST
+1. ARRAYLIST
 import java.util.*;
 class Main
 {
@@ -12,3 +12,418 @@ class Main
         System.out.println(obj);
     }
 }
+
+
+2. ARRAYLIST USING GNENERIC FUNCTION
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj);
+    }
+}
+
+
+3. ADDING AND DISPLAYING DATA IN AN ARRAYLIST
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.add(2,25);
+        System.out.println(obj.get(1));
+        System.out.println(obj);
+    }
+}
+
+
+4. REPLACING AND REMOVING DAATA FROM ARRAYLIST
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.set(2,25);
+        obj.remove(3);
+        System.out.println(obj);
+    }
+}
+
+
+5. REMOVING THE DATA BY SPECIFYING THE DATA AND FINDING THE SIZE OF ARRAYLIST
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.remove(Integer.valueOf(100));
+        System.out.println(obj);
+        System.out.println(obj.size());
+    }
+}
+
+
+6. CHECKING WHETHER THE VALUE IS PRESENT IN ARRAYLIST AND CHECKING WHETHER THE LIST IS EMPTY OR NOT
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj.contains(10));
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+    }
+}
+
+
+7. PRINTING THE INDEX OF AND LAST INDEX  OF THE VALUE
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj.indexOf(10));
+        System.out.println(obj.lastIndexOf(10));
+    }
+}
+
+
+8. LINKED LIST SYNTAXES
+1. add()
+Used to add elements to the LinkedList.
+obj.add(10);
+obj.add(20);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj);
+    }
+}
+Output
+[10, 20]
+
+2. addFirst()
+Adds element at the beginning.
+obj.addFirst(5);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.addFirst(10);
+        System.out.println(obj);
+    }
+}
+Output
+[5, 10, 20]
+
+3. addLast()
+Adds element at the end.
+obj.addLast(30);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.addFirst(10);
+        System.out.println(obj);
+    }
+}
+Output
+[5, 10, 20, 30]
+
+4. get()
+Access a specific index element.
+obj.get(1);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj.get(1));
+    }
+}
+Output
+10
+
+5. getFirst()
+Returns the first element.
+obj.getFirst();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj.getFirst());
+    }
+}
+Output
+5
+
+6. getLast()
+Returns the last element.
+obj.getLast();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj.getLast());
+    }
+}
+Output
+30
+
+7. set()
+Used to update/replace an element.
+obj.set(1, 100);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.set(2,25);
+        System.out.println(obj);
+    }
+}
+Output
+[5, 100, 20, 30]
+
+8. remove()
+Removes element using index.
+obj.remove(2);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.remove(2);
+        System.out.println(obj);
+    }
+}
+Output
+[5, 100, 30]
+
+9. removeFirst()
+Removes the first element.
+obj.removeFirst();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.removeFirst();
+        System.out.println(obj);
+    }
+}
+Output
+[100, 30]
+
+10. removeLast()
+Removes the last element.
+obj.removeLast();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.removeLast();
+        System.out.println(obj);
+    }
+}
+Output
+[100]
+
+11. contains()
+Checks whether element exists or not.
+obj.contains(100);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj.contains(10));
+    }
+}
+Output
+true
+
+12. size()
+Returns total number of elements.
+obj.size();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        System.out.println(obj.size());
+    }
+}
+Output
+1
+
+13. clear()
+Removes all elements from the LinkedList.
+obj.clear();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.clear();
+        System.out.println(obj);
+    }
+}
+
+14. isEmpty()
+Checks whether list is empty.
+obj.isEmpty();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        LinkedList obj = new LinkedList();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+        obj.clear();
+        System.out.println(obj.isEmpty());
+    }
+}
+
+

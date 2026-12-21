@@ -571,4 +571,180 @@ class Main
 }
 
 
-11. 
+11. 1. push() 
+Adds an element to the top of the stack. 
+Stack<Integer> st = new Stack<>(); 
+st.push(10); 
+st.push(20); 
+st.push(30); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        System.out.println(st);         //PUSHING THE ELEMENTS INTO THE STACK
+    }
+}
+Output 
+[10, 20, 30] 
+
+2. pop() 
+Removes and returns the top element. 
+st.pop(); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.pop();
+        System.out.println(st);
+    }
+}
+Output 
+30 
+Stack becomes 
+[10, 20] 
+
+3. peek() 
+Returns the top element without removing it. 
+st.peek(); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        System.out.println(st.peek());
+    }
+}
+Output 
+20 
+
+4. empty() 
+Checks whether the stack is empty. 
+st.empty(); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        System.out.println(st.empty());
+    }
+}
+Output 
+false 
+5. search() 
+Returns the position of an element from the top (1-based). 
+st.search(10); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        System.out.println(st.search(21));
+    }
+}
+Output 
+2 
+
+6. add() 
+Adds an element to the end (inherited from Vector). 
+st.add(40); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.add(10);
+        System.out.println(st);
+    }
+}
+Output 
+[10, 20, 40] 
+
+7. get() 
+Returns the element at the specified index. 
+st.get(1);
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        System.out.println(st.get(2));
+    }
+}
+Output 
+20 
+
+8. set() 
+Updates an element. 
+st.set(1, 100); 
+
+Output 
+[10, 100, 40] 
+9. contains() 
+Checks whether an element exists. 
+st.contains(100); 
+Output 
+true 
+10. remove(int index) 
+Removes an element using its index. 
+st.remove(1); 
+Output 
+[10, 40] 
+11. remove(Object o) 
+Removes the specified element. 
+st.remove(Integer.valueOf(40)); 
+Output 
+[10] 
+12. clear() 
+Removes all elements. 
+st.clear(); 
+Output 
+[] 
+13. size() 
+Returns the number of elements. 
+st.size(); 
+Output 
+3 
+14. isEmpty() 
+Checks whether the stack is empty. 
+st.isEmpty(); 
+Output 
+true 
+15. firstElement() 
+Returns the bottom (first) element

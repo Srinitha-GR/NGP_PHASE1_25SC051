@@ -714,41 +714,161 @@ Output
 8. set() 
 Updates an element. 
 st.set(1, 100); 
-
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.set(2,100);
+        System.out.print(st);
+    }
+}
 Output 
 [10, 100, 40] 
+
 9. contains() 
 Checks whether an element exists. 
 st.contains(100); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.set(2,100);
+        System.out.print(st.contains(100));
+    }
+}
 Output 
 true 
+
 10. remove(int index) 
 Removes an element using its index. 
 st.remove(1); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.remove(2);
+        System.out.print(st);
+    }
+}
 Output 
 [10, 40] 
+
 11. remove(Object o) 
 Removes the specified element. 
 st.remove(Integer.valueOf(40)); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.remove(Integer.valueOf(23));
+        System.out.print(st);
+    }
+}
 Output 
 [10] 
+
 12. clear() 
 Removes all elements. 
-st.clear(); 
+st.clear();
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.clear();
+        System.out.print(st);
+    }
+}
 Output 
 [] 
+
 13. size() 
 Returns the number of elements. 
 st.size(); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        System.out.print(st.size());
+    }
+}
 Output 
 3 
+
 14. isEmpty() 
 Checks whether the stack is empty. 
 st.isEmpty(); 
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        st.clear();
+        System.out.print(st.isEmpty());
+    }
+}
 Output 
 true 
+
 15. firstElement() 
 Returns the bottom (first) element
+Code
+import java.util.*;
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+        int n = x.nextInt();
+        for(int i = 0; i<n; i++)
+        st.push(x.nextInt());
+        System.out.print(st.firstElement());
+    }
+}
+Output
+5
+12 23 3 4 5
+12
 
 
 12. VECTOR

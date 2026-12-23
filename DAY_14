@@ -1,0 +1,101 @@
+1. SUM OF N NATURAL NUMBERS USING RECURSION
+import java.util.*;
+class Main
+{
+    int sum(int n)
+    {
+        if(n == 0)
+        return n;
+        else
+        return n+sum(n-1);
+    }
+    public static void main (String[] args) {
+       Scanner x = new Scanner(System.in);
+       int n = x.nextInt();
+       Main ob = new Main();
+       int s = ob.sum(n);
+       System.out.print(s);
+    }
+}
+
+2. FACTORIAL OF A NUMBER USING RECURSION
+import java.util.*;
+class Main
+{
+    int fact(int n)
+    {
+        if(n == 0)
+        return 1;
+        else
+        return n*fact(n-1);
+    }
+    public static void main (String[] args) {
+       Scanner x = new Scanner(System.in);
+       int n = x.nextInt();
+       Main ob = new Main();
+       int s = ob.fact(n);
+       System.out.print(s);
+    }
+}
+
+3. FIBONACCI SERIES USING RECURSION
+import java.util.*;
+class Main
+{
+    int fibo(int n)
+    {
+        if(n == 0)
+        return 0;
+        if(n == 1)
+        return 1;
+        else
+        return fibo(n-1)+fibo(n-2);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        Main ob = new Main();
+        int f = ob.fibo(n);
+        System.out.print(f);
+    }
+}
+
+4. PREDICT THE OUTPUT
+class Main
+{
+    static void fun(int n)
+    {
+        if(n == 0)
+        return;
+        fun(n-1);
+        fun(n-1);
+        System.out.print("*");
+    }
+    public static void main (String[] args) {
+        fun(3);
+    }
+}
+
+Output
+*******
+
+5. FIND THE PRODUCT OF EACH DIGIT USING RECURSION
+import java.util.*;
+class Main
+{
+    int prod(int n)
+    {
+        if(n == 0)
+        return 1;
+        else
+        return n%10*prod(n/10);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        Main ob = new Main();
+        int p = ob.prod(n);
+        System.out.print(p);
+    }
+}
+

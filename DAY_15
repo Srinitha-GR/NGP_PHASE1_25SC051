@@ -1,0 +1,24 @@
+1. SUM OF ARRAY ELEMENTS USING RECURSION
+import java.util.*;
+class Main
+{
+    int sum(int a[], int n)
+    {
+        if(n < 0)
+        return 0;
+        else
+        return a[n]+sum(a, n-1);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int a[] = new int[n];
+        for(int i = 0; i<n; i++)
+        a[i] = x.nextInt();
+        Main ob = new Main();
+        int s = ob.sum(a, n-1);
+        System.out.print(s);
+    }
+}
+
+2. 

@@ -474,4 +474,78 @@ class Main
     }
 }
 
-7. 
+7. DELETION IN SINGLY LINKED LIST
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data = d;
+        this.next = null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void del(int p)
+    {
+        if(p == 1)
+        {
+            head = head.next;
+            return;
+        }
+        Node tail = head;
+        for(int i = 1; i<p-1; i++)
+        tail = tail.next;
+        Node t = tail.next.next;
+        tail.next = t;
+    }
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head == null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void display()
+    {
+        if(head == null)
+        {
+            System.out.print("Linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail = head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail = tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int d = x.nextInt();
+        Main m = new Main();
+        while(d!=-1)
+        {
+            m.insert(d);
+            d = x.nextInt();
+        }
+        int p = x.nextInt();
+        m.del(p);
+        m.display();
+    }
+}
+
+

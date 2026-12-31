@@ -252,7 +252,7 @@ class Main
     }
 }
 
-4.QUEUE LINKEDLIST IMPLEMENTATION
+4.QUEUE ARRAY IMPLEMENTATION
 import java.util.*;
 class Queue
 {
